@@ -1,5 +1,9 @@
 Hi, I'm Aryan. I work across full-stack engineering and machine learning (Python, PyTorch, TypeScript), with a focus on debugging and improving ML training, data, and inference libraries.
 
+### Projects
+
+- **[lorascope](https://github.com/Smartkamel/lorascope)**: Fast CPU-only diagnostics, exact low-rank SVD analysis, fp16/bf16 precision auditing, and checkpoint diffing for LoRA and PEFT adapters.
+
 ### Selected Open-Source Contributions
 
 - **huggingface/trl** ([#9136](https://github.com/huggingface/trl/pull/9136)): Copy `ParameterDict` adapter weights into reference adapters in DPO, GRPO, KTO, and RLOO trainers.
