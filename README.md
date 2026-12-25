@@ -12,6 +12,7 @@ I run [MONOGUILD](https://monoguild.com), a studio for financial software, web p
 
 ### Selected Open-Source Contributions
 
+- **kornia/kornia** ([#7075](https://github.com/kornia/kornia/pull/7075)): Prevent half precision overflow and preserve duplicate augmentations in profiler.
 - **huggingface/trl** ([#9136](https://github.com/huggingface/trl/pull/9136)): Copy `ParameterDict` adapter weights into reference adapters in DPO, GRPO, KTO, and RLOO trainers.
 - **huggingface/datasets** ([#9365](https://github.com/huggingface/datasets/pull/9365)): Fix `SharedBlockCacheFileSystem` negative offsets in `cat_file` and `CachedBlockFile.readline`.
 - **huggingface/sentence-transformers** ([#4654](https://github.com/huggingface/sentence-transformers/pull/4654)): Restore PEFT adapter checkpoints in place in `BaseTrainer._load_from_checkpoint`.
