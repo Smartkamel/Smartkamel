@@ -1,11 +1,14 @@
 Hi, I'm Aryan. I work across full-stack engineering and machine learning (Python, PyTorch, TypeScript), with a focus on debugging and improving ML training, data, and inference libraries.
 
+I run [MONOGUILD](https://monoguild.com), a studio for financial software, web platforms and online stores.
+
 ### Projects
 
 - **[lorascope](https://github.com/Smartkamel/lorascope)**: Fast CPU diagnostics, exact low rank SVD analysis, fp16/bf16 precision auditing, and checkpoint diffing for LoRA and PEFT adapters.
 - **[chunkdiff](https://github.com/Smartkamel/chunkdiff)**: Zero dependency RAG chunking and retrieval debugger with CLI evaluation, CI regression gates, and an interactive local web UI.
 - **[pytorch-agent-skills](https://github.com/Smartkamel/pytorch-agent-skills)**: Modular AI coding agent skills (`SKILL.md` plus helper scripts) for PyTorch mixed precision, LoRA/PEFT debugging, RAG evaluation, and Hugging Face dataset audits.
 - **[slate-ui-kit](https://github.com/Smartkamel/slate-ui-kit)**: Three layer CSS design token system and accessible vanilla JavaScript developer UI kit with dark/light mode and command palette.
+- **[solrisk-terminal](https://github.com/Smartkamel/solrisk-terminal)**: Trading risk terminal for Solana with a backtester and a practice desk that blocks orders above your own limits.
 
 ### Selected Open-Source Contributions
 
@@ -18,4 +21,5 @@ Hi, I'm Aryan. I work across full-stack engineering and machine learning (Python
 
 ### Contact
 
-- Email: raxorateam@gmail.com
+- Website: [monoguild.com](https://monoguild.com)
+- Email: monoguildteam@gmail.com
