@@ -2,8 +2,10 @@ Hi, I'm Aryan. I work across full-stack engineering and machine learning (Python
 
 ### Projects
 
-- **[lorascope](https://github.com/Smartkamel/lorascope)**: Fast CPU-only diagnostics, exact low-rank SVD analysis, fp16/bf16 precision auditing, and checkpoint diffing for LoRA and PEFT adapters.
-- **[chunkdiff](https://github.com/Smartkamel/chunkdiff)**: Zero-dependency RAG chunking and retrieval debugger with CLI evaluation, CI regression gates, and an interactive local web UI.
+- **[lorascope](https://github.com/Smartkamel/lorascope)**: Fast CPU diagnostics, exact low rank SVD analysis, fp16/bf16 precision auditing, and checkpoint diffing for LoRA and PEFT adapters.
+- **[chunkdiff](https://github.com/Smartkamel/chunkdiff)**: Zero dependency RAG chunking and retrieval debugger with CLI evaluation, CI regression gates, and an interactive local web UI.
+- **[pytorch-agent-skills](https://github.com/Smartkamel/pytorch-agent-skills)**: Modular AI coding agent skills (`SKILL.md` plus helper scripts) for PyTorch mixed precision, LoRA/PEFT debugging, RAG evaluation, and Hugging Face dataset audits.
+- **[slate-ui-kit](https://github.com/Smartkamel/slate-ui-kit)**: Three layer CSS design token system and accessible vanilla JavaScript developer UI kit with dark/light mode and command palette.
 
 ### Selected Open-Source Contributions
 
