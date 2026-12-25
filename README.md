@@ -3,6 +3,7 @@ Hi, I'm Aryan. I work across full-stack engineering and machine learning (Python
 ### Projects
 
 - **[lorascope](https://github.com/Smartkamel/lorascope)**: Fast CPU-only diagnostics, exact low-rank SVD analysis, fp16/bf16 precision auditing, and checkpoint diffing for LoRA and PEFT adapters.
+- **[chunkdiff](https://github.com/Smartkamel/chunkdiff)**: Zero-dependency RAG chunking and retrieval debugger with CLI evaluation, CI regression gates, and an interactive local web UI.
 
 ### Selected Open-Source Contributions
 
