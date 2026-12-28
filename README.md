@@ -1,26 +1,28 @@
-Hi, I'm Aryan. I work across full-stack engineering and machine learning (Python, PyTorch, TypeScript), with a focus on debugging and improving ML training, data, and inference libraries.
+Hi, I'm Aryan. I work across full stack engineering and machine learning (Python, PyTorch, TypeScript), with a focus on debugging and improving ML training, data, and inference libraries.
 
 I run [MONOGUILD](https://monoguild.com), a studio for financial software, web platforms and online stores.
 
 ### Projects
 
-- **[lorascope](https://github.com/Smartkamel/lorascope)**: Fast CPU diagnostics, exact low rank SVD analysis, fp16/bf16 precision auditing, and checkpoint diffing for LoRA and PEFT adapters.
-- **[chunkdiff](https://github.com/Smartkamel/chunkdiff)**: Zero dependency RAG chunking and retrieval debugger with CLI evaluation, CI regression gates, and an interactive local web UI.
-- **[pytorch-agent-skills](https://github.com/Smartkamel/pytorch-agent-skills)**: Modular AI coding agent skills (`SKILL.md` plus helper scripts) for PyTorch mixed precision, LoRA/PEFT debugging, RAG evaluation, and Hugging Face dataset audits.
-- **[slate-ui-kit](https://github.com/Smartkamel/slate-ui-kit)**: Three layer CSS design token system and accessible vanilla JavaScript developer UI kit with dark/light mode and command palette.
-- **[solrisk-terminal](https://github.com/Smartkamel/solrisk-terminal)**: Trading risk terminal for Solana with a backtester and a practice desk that blocks orders above your own limits.
+* **[agentshunt](https://github.com/Smartkamel/agentshunt)**: Local Chrome DevTools and runtime firewall for AI coding agents (`npx agentshunt demo`). Inspect live turns, pinpoint prompt cache breaks, scrub `.env` secrets both ways across split SSE streams, and stop runaway loops locally with zero production dependencies.
+* **[lorascope](https://github.com/Smartkamel/lorascope)**: Fast CPU diagnostics, exact low rank SVD analysis, fp16/bf16 precision auditing, and checkpoint diffing for LoRA and PEFT adapters.
+* **[chunkdiff](https://github.com/Smartkamel/chunkdiff)**: Zero dependency RAG chunking and retrieval debugger with CLI evaluation, CI regression gates, and an interactive local web UI.
+* **[pytorch-agent-skills](https://github.com/Smartkamel/pytorch-agent-skills)**: Modular AI coding agent skills (`SKILL.md` plus helper scripts) for PyTorch mixed precision, LoRA/PEFT debugging, RAG evaluation, and Hugging Face dataset audits.
+* **[slate-ui-kit](https://github.com/Smartkamel/slate-ui-kit)**: Three layer CSS design token system and accessible vanilla JavaScript developer UI kit with dark/light mode and command palette.
+* **[solrisk-terminal](https://github.com/Smartkamel/solrisk-terminal)**: Trading risk terminal for Solana with a backtester and a practice desk that blocks orders above your own limits.
 
-### Selected Open-Source Contributions
+### Selected Open Source Contributions
 
-- **kornia/kornia** ([#7075](https://github.com/kornia/kornia/pull/7075)): Prevent half precision overflow and preserve duplicate augmentations in profiler.
-- **huggingface/trl** ([#9136](https://github.com/huggingface/trl/pull/9136)): Copy `ParameterDict` adapter weights into reference adapters in DPO, GRPO, KTO, and RLOO trainers.
-- **huggingface/datasets** ([#9365](https://github.com/huggingface/datasets/pull/9365)): Fix `SharedBlockCacheFileSystem` negative offsets in `cat_file` and `CachedBlockFile.readline`.
-- **huggingface/sentence-transformers** ([#4654](https://github.com/huggingface/sentence-transformers/pull/4654)): Restore PEFT adapter checkpoints in place in `BaseTrainer._load_from_checkpoint`.
-- **huggingface/sentence-transformers** ([#4631](https://github.com/huggingface/sentence-transformers/pull/4631)): Preserve unnormalized embeddings for non-cosine models in `mine_hard_negatives`.
-- **huggingface/sentence-transformers** ([#4617](https://github.com/huggingface/sentence-transformers/pull/4617)): Expose `similarity` and `similarity_pairwise` on wrapped models in losses.
-- **huggingface/sentence-transformers** ([#4609](https://github.com/huggingface/sentence-transformers/pull/4609)): Fix `learning_rate_mapping` leaking frozen parameters into the optimizer.
+* **kornia/kornia** ([#7075](https://github.com/kornia/kornia/pull/7075)): Prevent half precision overflow and preserve duplicate augmentations in profiler.
+* **huggingface/trl** ([#9136](https://github.com/huggingface/trl/pull/9136)): Copy `ParameterDict` adapter weights into reference adapters in DPO, GRPO, KTO, and RLOO trainers.
+* **huggingface/datasets** ([#9365](https://github.com/huggingface/datasets/pull/9365)): Fix `SharedBlockCacheFileSystem` negative offsets in `cat_file` and `CachedBlockFile.readline`.
+* **huggingface/sentence-transformers** ([#4654](https://github.com/huggingface/sentence-transformers/pull/4654)): Restore PEFT adapter checkpoints in place in `BaseTrainer._load_from_checkpoint`.
+* **huggingface/sentence-transformers** ([#4631](https://github.com/huggingface/sentence-transformers/pull/4631)): Preserve unnormalized embeddings for non cosine models in `mine_hard_negatives`.
+* **huggingface/sentence-transformers** ([#4617](https://github.com/huggingface/sentence-transformers/pull/4617)): Expose `similarity` and `similarity_pairwise` on wrapped models in losses.
+* **huggingface/sentence-transformers** ([#4609](https://github.com/huggingface/sentence-transformers/pull/4609)): Fix `learning_rate_mapping` leaking frozen parameters into the optimizer.
 
 ### Contact
 
-- Website: [monoguild.com](https://monoguild.com)
-- Email: monoguildteam@gmail.com
+* Website: [monoguild.com](https://monoguild.com)
+* Dev.to: [dev.to/smartkamel](https://dev.to/smartkamel)
+* Email: monoguildteam@gmail.com
